@@ -24,22 +24,24 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+STEP 1: Identifying the Given Model
+       Identify the given mechanical component model.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+STEP 2: Importing the Components
+             Firstly, import all the necessary parts into the assembly project. Here, we use Finger, Gear Linkage, Secondary Linkage and Base. To import the components, use the Insert Derive option in Insert → Insert Derive.
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+STEP 3: Placing the Base
+        Place the base model onto the X-Y plane.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+STEP 4: Aligning the Components
+         Align the imported Gear Linkage model in its respective slot of the base. Use Modify → Align. First, select the "From" coordinates and then select the "To" coordinates in the given base model. If the model does not align properly, use the Flip option to bring the component to the desired position.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+STEP 5: Aligning the Remaining Components
+         Follow the same steps to align the remaining components into their respective slots on the base component.
+<img width="405" height="136" alt="Screenshot 2026-11-22 153623" src="https://github.com/user-attachments/assets/db2352c0-5db1-4b97-8e8f-55bc7c743e89" />
+
+NOTE:
+If the components do not fit properly into the slots, move them into the slots using the Move option.
 
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
@@ -48,6 +50,8 @@ If the components do not fit properly into the slots, it can be moved into the s
 ![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
 
 ## OUTPUT:
+<img width="1095" height="777" alt="Screenshot 2026-12-06 110824" src="https://github.com/user-attachments/assets/178dcd06-b7df-4715-9566-8794fdb987e1" />
+<img width="995" height="708" alt="Screenshot 2026-12-06 110937" src="https://github.com/user-attachments/assets/5cb484f2-2765-4c45-8cce-6e6d277f2d09" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
